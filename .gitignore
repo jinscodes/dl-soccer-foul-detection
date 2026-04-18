@@ -17,5 +17,8 @@ models/checkpoints/
 # logs
 logs/
 
+# Notion exports
+notion_*.md
+
 # macOS
 .DS_Store
