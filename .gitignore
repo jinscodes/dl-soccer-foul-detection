@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Data (VERY IMPORTANT)
+data/raw_clips/
+data/processed/
+data/cookies.txt
+
+# Model checkpoints (large binary files)
+models/checkpoints/
+
+# Claude Code local settings
+.claude/
+
+# logs
+logs/
+
+# macOS
+.DS_Store

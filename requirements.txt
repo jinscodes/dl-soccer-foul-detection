@@ -1,0 +1,46 @@
+# ══════════════════════════════════════════════════════════════════════════════
+# Soccer Foul Detection — Requirements
+# MacBook M4 Pro (48 GB RAM)  •  Python ≥ 3.10
+# ══════════════════════════════════════════════════════════════════════════════
+#
+# INSTALL ORDER (important on Apple Silicon):
+#   1. pip install torch torchvision torchaudio          # official MPS wheels
+#   2. brew install ffmpeg                                # system ffmpeg
+#   3. pip install -r requirements.txt
+# ══════════════════════════════════════════════════════════════════════════════
+
+# ── Deep Learning (Apple MPS) ─────────────────────────────────────────────────
+torch>=2.3.0
+torchvision>=0.18.0
+torchaudio>=2.3.0
+
+# ── Video Download ────────────────────────────────────────────────────────────
+yt-dlp>=2024.4.9           # YouTube segment download (keep updated — YT changes cookies)
+ffmpeg-python>=0.2.0       # Python bindings for ffmpeg trim/transcode
+
+# ── Video I/O & Frame Extraction ─────────────────────────────────────────────
+opencv-python>=4.9.0       # Frame extraction, resizing, colour ops
+av>=12.0.0                 # PyAV — in-memory libavcodec decode (faster than cv2 for sequences)
+imageio>=2.34.0            # ffmpeg-backed video read/write fallback
+imageio-ffmpeg>=0.4.9      # ffmpeg binary backend for imageio
+
+# ── Data & ML Utilities ───────────────────────────────────────────────────────
+numpy>=1.26.0
+pandas>=2.2.0              # CSV parsing, dataset manifest management
+scikit-learn>=1.4.0        # Stratified splits, balanced accuracy metric
+einops>=0.7.0              # Elegant tensor rearrangement for transformer ops
+
+# ── Progress & Logging ────────────────────────────────────────────────────────
+tqdm>=4.66.0
+rich>=13.7.0               # Beautiful terminal output and progress bars
+
+# ── SoccerNet API (optional — for MVFoul download) ───────────────────────────
+SoccerNet>=0.1.50
+
+# ── Visualisation ─────────────────────────────────────────────────────────────
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# ── Development / Notebooks ───────────────────────────────────────────────────
+jupyter>=1.0.0
+ipywidgets>=8.1.0

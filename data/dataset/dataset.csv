@@ -1,0 +1,105 @@
+video_id,url,foul_type,start_t,end_t,attacking_team,defending_team,referee_decision,camera_angle,contact_point,card,Issue,is_penalty_box
+vid_001,https://www.youtube.com/watch?v=wtoHZg0RstQ,1,14:42,14:47,MCI,CHE,0,0,Ankle,0,-,0
+vid_002,https://www.youtube.com/watch?v=wtoHZg0RstQ,0,3:16,3:19,CHE,MCI,0,1,Back,0,-,0
+vid_003,https://www.youtube.com/watch?v=6v5hWHPIkrg,0,12:05,12:08,EVE,CHE,0,0,Face,1,-,0
+vid_004,https://www.youtube.com/watch?v=BO_dUFLgJIE,2,6:34,6:40,AC Millan,Torino,0,0,Hand,1,-,0
+vid_005,https://www.youtube.com/watch?v=BO_dUFLgJIE,1,12:18,12:23,AC Millan,Torino,0,0,Ankle,1,-,0
+vid_006,https://www.youtube.com/watch?v=xSAhaDA3r0Y,2,1:00,1:04,Roma,Empoli,0,0,Hand,1,-,0
+vid_007,https://www.youtube.com/watch?v=H3hUlbzL8zM,1,4:06,4:10,BAR,GIR,0,0,Ankle,1,-,0
+vid_008,https://www.youtube.com/watch?v=gHveJbY4svw,1,3:45,3:48,BAY,LEV,0,0,Leg,1,-,0
+vid_009,https://www.youtube.com/watch?v=ENAhL0C9-1s,0,5:34,5:37,BAY,FRA,0,1,Face,0,-,0
+vid_010,https://www.youtube.com/watch?v=4PVSVPhwC5U,1,6:54,7:00,BAR,ALA,0,0,Leg,0,-,0
+vid_011,https://www.youtube.com/watch?v=dBxZsm6TzUE&list=PLOBJcgsf7SQNXnj9fGaFrsBT3Hg961-uz,3,0:27,0:30,SJ,MIN,0,0,Body,1,-,0
+vid_012,https://www.youtube.com/watch?v=g1ZtDG9TX14&list=PLOBJcgsf7SQNXnj9fGaFrsBT3Hg961-uz&index=2,1,0:13,0:16,RSCA,KVO,1,0,Leg,0,Simulation,0
+vid_013,https://www.youtube.com/watch?v=26wxab105lU&list=PLOBJcgsf7SQNXnj9fGaFrsBT3Hg961-uz&index=5,1,0:29,0:36,CHA,NC,0,0,Leg,0,,0
+vid_014,https://www.youtube.com/watch?v=GE0BUdGmBgo,1,2:04,2:08,RM,RS,0,0,Leg,0,,0
+vid_015,https://www.youtube.com/watch?v=GE0BUdGmBgo,1,3:37,3:40,RS,RM,0,0,Ankle,1,,0
+vid_016,https://www.youtube.com/watch?v=GE0BUdGmBgo,1,6:40,6:43,RS,RM,0,0,Leg,1,Bad call,0
+vid_017,https://www.youtube.com/watch?v=s34H4_WAbj4,2,0:31,0:34,RO,GIR,0,1,Hand,1,,0
+vid_018,https://www.youtube.com/watch?v=s34H4_WAbj4,1,1:21,1:25,GIR,RO,0,0,Leg,1,,0
+vid_019,https://www.youtube.com/watch?v=s34H4_WAbj4,1,2:22,2:24,GIR,RO,0,1,Ankle,1,,0
+vid_020,https://www.youtube.com/watch?v=F2LYawzW_mw,1,5:39,5:46,LIV,NEW,0,0,Ankle,1,,0
+vid_021,https://www.youtube.com/watch?v=F2LYawzW_mw,1,16:39,16:46,LIV,NEW,0,0,Ankle,0,,0
+vid_022,https://www.youtube.com/watch?v=eyKa-xvHDQA,2,2:57,3:01,MCI,SHU,0,0,Hand,1,,0
+vid_023,https://www.youtube.com/watch?v=Q7nHaVltY_g,1,1:21,1:24,BRE,EVE,0,0,Ankle,0,,0
+vid_024,https://www.youtube.com/watch?v=3gmEI6aPyhc,1,3:10,3:13,ARS,BOU,0,0,Hand,0,,0
+vid_025,https://www.youtube.com/watch?v=KxzzvrqVcyY,3,1:20,1:26,BHA,EVE,0,0,Body,2,Obvious goal opportunity,1
+vid_026,https://www.youtube.com/watch?v=KxzzvrqVcyY,1,2:57,3:00,MU,SOU,0,0,Ankle,2,-,1
+vid_027,https://www.youtube.com/watch?v=KxzzvrqVcyY,1,3:20,3:23,BHA,NF,0,0,Ankle,0,-,1
+vid_028,https://www.youtube.com/watch?v=KxzzvrqVcyY,0,4:45,4:47,MCI,ARS,0,0,Body,0,-,1
+vid_029,https://www.youtube.com/watch?v=KxzzvrqVcyY,0,7:24,7:27,AVL,FUL,0,0,Body,2,Obvious goal opportunity,0
+vid_030,https://www.youtube.com/watch?v=KxzzvrqVcyY,3,7:28,7:34,LEI,SOU,0,0,Body,2,Obvious goal opportunity,0
+vid_031,https://www.youtube.com/watch?v=KxzzvrqVcyY,3,8:16,8:20,BOU,ARS,0,0,Body,2,Obvious goal opportunity,1
+vid_032,https://www.youtube.com/watch?v=KxzzvrqVcyY,0,8:56,9:01,IPS,LEI,0,0,Body,0,-,0
+vid_033,https://www.youtube.com/watch?v=KxzzvrqVcyY,1,9:50,9:52,NFO,WHU,0,0,Leg,2,Obvious goal opportunity,1
+vid_034,https://www.youtube.com/watch?v=KxzzvrqVcyY,3,13:44,13:47,CHE,SOU,0,0,Hair,2,-,0
+vid_035,https://www.youtube.com/watch?v=KxzzvrqVcyY,0,16:59,17:03,WOL,MU,0,0,Body,0,-,1
+vid_036,https://www.youtube.com/watch?v=KxzzvrqVcyY,3,19:10,19:12,AVL,IPS,0,0,Body,0,-,1
+vid_037,https://www.youtube.com/watch?v=KxzzvrqVcyY,1,19:19,19:24,WOL,BOU,0,0,Ankle,2,-,1
+vid_038,https://www.youtube.com/watch?v=KxzzvrqVcyY,3,20:43,20:45,WHU,ARS,0,0,Body,2,Obvious goal opportunity,1
+vid_039,https://www.youtube.com/watch?v=KxzzvrqVcyY,3,25:52,25:57,NEW,IPS,0,0,Body,0,-,1
+vid_040,https://www.youtube.com/watch?v=KxzzvrqVcyY,3,27:09,27:13,BOU,AVL,0,0,Body,1,-,1
+vid_041,https://www.youtube.com/watch?v=KxzzvrqVcyY,0,27:15,27:21,NEW,CHE,0,0,Face,2,-,1
+vid_042,https://www.youtube.com/watch?v=KxzzvrqVcyY,3,28:53,28:56,BOU,MCI,0,0,Body,2,Obvious goal opportunity,1
+vid_043,https://www.youtube.com/watch?v=KxzzvrqVcyY,1,29:25,29:29,MCI,BOU,0,0,Ankle,2,-,1
+vid_044,https://www.youtube.com/watch?v=KxzzvrqVcyY,0,30:06,30:08,MU,AVL,0,0,Body,2,Obvious goal opportunity,1
+vid_045,https://www.youtube.com/watch?v=KxzzvrqVcyY,0,30:13,30:17,MU,AVL,0,0,Body,2,Obvious goal opportunity,1
+vid_046,https://www.youtube.com/watch?v=KxzzvrqVcyY,0,30:17,30:22,MU,AVL,0,0,Body,2,Obvious goal opportunity,1
+vid_047,https://www.youtube.com/watch?v=KxzzvrqVcyY,1,30:43,30:48,CP,LIV,0,0,Leg,2,Obvious goal opportunity,1
+vid_048,https://www.youtube.com/watch?v=7rbSxO10Cek,3,03:33,03:40,EVE,BOU,0,0,Body,2,Obvious goal opportunity,1
+vid_049,https://www.youtube.com/watch?v=7rbSxO10Cek,1,04:50,04:53,TOT,CAR,0,0,Leg,2,-,1
+vid_050,https://www.youtube.com/watch?v=7rbSxO10Cek,1,07:03,07:07,MCI,SOU,0,0,Leg,2,-,1
+vid_051,https://www.youtube.com/watch?v=7rbSxO10Cek,1,08:38,08:40,MCI,WOL,0,0,Leg,2,-,1
+vid_052,https://www.youtube.com/watch?v=7rbSxO10Cek,1,08:40,08:43,MCI,WOL,0,0,Leg,2,-,1
+vid_053,https://www.youtube.com/watch?v=TOz8FV6gYJ0,0,09:02,09:05,ATM,BAR,0,1,Body,2,Obvious goal opportunity,1
+vid_054,https://www.youtube.com/watch?v=TOz8FV6gYJ0,0,09:14,09:17,ATM,BAR,0,0,Body,2,Obvious goal opportunity,1
+vid_055,https://www.youtube.com/watch?v=_9I027tIYxE,0,03:25,03:28,ATM,BAR,0,1,Leg,2,Obvious goal opportunity,1
+vid_056,https://www.youtube.com/watch?v=_9I027tIYxE,0,03:55,03:58,ATM,BAR,0,0,Leg,2,Obvious goal opportunity,1
+vid_057,https://www.youtube.com/watch?v=j4rbHl-3aL0,1,00:46,0:50,MU,CRY,1,0,Ankle,1,Clear tackle,1
+vid_058,https://www.youtube.com/watch?v=j4rbHl-3aL0,1,01:45,01:47,AVL,CHE,1,1,Ankle,1,Clear tackle,1
+vid_059,https://www.youtube.com/watch?v=j4rbHl-3aL0,1,01:53,01:56,AVL,CHE,1,1,Ankle,1,Clear tackle,1
+vid_060,https://www.youtube.com/watch?v=j4rbHl-3aL0,1,01:57,02:01,AVL,CHE,1,0,Ankle,1,Clear tackle,1
+vid_061,https://www.youtube.com/watch?v=j4rbHl-3aL0,1,02:04,02:07,CHE,AVL,1,1,Leg,1,Clear tackle,0
+vid_062,https://www.youtube.com/watch?v=j4rbHl-3aL0,1,02:10,02:12,CHE,AVL,1,1,Leg,1,Clear tackle,0
+vid_063,https://www.youtube.com/watch?v=j4rbHl-3aL0,1,02:12,02:16,CHE,AVL,1,0,Leg,1,Clear tackle,0
+vid_064,https://www.youtube.com/watch?v=j4rbHl-3aL0,1,02:23,02:25,NEW,WHU,1,1,Leg,1,Clear tackle,0
+vid_065,https://www.youtube.com/watch?v=j4rbHl-3aL0,1,02:33,02:35,NEW,WHU,1,1,Leg,1,Clear tackle,0
+vid_066,https://www.youtube.com/watch?v=j4rbHl-3aL0,1,02:37,02:38,NEW,WHU,1,0,Leg,1,Clear tackle,0
+vid_067,https://www.youtube.com/watch?v=j4rbHl-3aL0,1,02:44,02:46,CRY,SWA,1,1,Ankle,1,Clear tackle,0
+vid_068,https://www.youtube.com/watch?v=j4rbHl-3aL0,1,02:54,02:56,CRY,SWA,1,1,Ankle,1,Clear tackle,0
+vid_069,https://www.youtube.com/watch?v=j4rbHl-3aL0,1,02:58,03:01,CRY,SWA,1,0,Ankle,1,Clear tackle,0
+vid_070,https://www.youtube.com/watch?v=j4rbHl-3aL0,1,03:16,03:18,CHE,MU,1,1,Ankle,1,Clear tackle,0
+vid_071,https://www.youtube.com/watch?v=j4rbHl-3aL0,1,03:22,03:24,CHE,MU,1,0,Ankle,1,Clear tackle,0
+vid_072,https://www.youtube.com/watch?v=j4rbHl-3aL0,1,03:35,03:37,CHE,WOL,1,1,Ankle,1,Clear tackle,0
+vid_073,https://www.youtube.com/watch?v=j4rbHl-3aL0,1,03:43,03:45,CHE,WOL,1,0,Ankle,1,Clear tackle,0
+vid_074,https://www.youtube.com/watch?v=j4rbHl-3aL0,1,03:46,03:49,CHE,WOL,1,0,Ankle,1,Clear tackle,0
+vid_075,https://www.youtube.com/watch?v=j4rbHl-3aL0,1,04:59,05:01,FUL,MU,1,0,Ankle,1,Clear tackle,0
+vid_076,https://www.youtube.com/watch?v=j4rbHl-3aL0,1,05:11,05:13,WAT,BOU,1,1,Ankle,1,Clear tackle,0
+vid_077,https://www.youtube.com/watch?v=j4rbHl-3aL0,1,05:23,05:24,WAT,BOU,1,1,Ankle,1,Clear tackle,0
+vid_078,https://www.youtube.com/watch?v=j4rbHl-3aL0,1,05:26,05:28,WAT,BOU,1,0,Ankle,1,Clear tackle,0
+vid_079,https://www.youtube.com/watch?v=YCGYo9peB4E&list=PLXEMPXZ3PY1hbtWszqtxDoe4ZtTE4bw7x&index=1084,3,00:09,00:10,CRY,BUR,0,1,Body,2,Obvious goal opportunity,1
+vid_080,https://www.youtube.com/watch?v=YCGYo9peB4E&list=PLXEMPXZ3PY1hbtWszqtxDoe4ZtTE4bw7x&index=1084,3,00:39,00:41,CRY,BUR,0,1,Body,2,Obvious goal opportunity,1
+vid_081,https://www.youtube.com/watch?v=YCGYo9peB4E&list=PLXEMPXZ3PY1hbtWszqtxDoe4ZtTE4bw7x&index=1084,3,00:46,00:48,CRY,BUR,0,1,Body,2,Obvious goal opportunity,1
+vid_082,https://www.youtube.com/watch?v=YCGYo9peB4E&list=PLXEMPXZ3PY1hbtWszqtxDoe4ZtTE4bw7x&index=1084,3,00:52,00:56,CRY,BUR,0,0,Body,2,Obvious goal opportunity,1
+vid_083,https://www.youtube.com/watch?v=aR6pA7svO1Y&list=PLXEMPXZ3PY1hbtWszqtxDoe4ZtTE4bw7x&index=1542,1,00:02,00:04,WHU,SHU,0,1,Ankle,2,-,1
+vid_084,https://www.youtube.com/watch?v=aR6pA7svO1Y&list=PLXEMPXZ3PY1hbtWszqtxDoe4ZtTE4bw7x&index=1542,1,00:42,00:44,WHU,SHU,0,0,Ankle,2,-,1
+vid_085,https://www.youtube.com/watch?v=aR6pA7svO1Y&list=PLXEMPXZ3PY1hbtWszqtxDoe4ZtTE4bw7x&index=1542,1,00:47,00:50,WHU,SHU,0,0,Ankle,2,-,1
+vid_086,https://www.youtube.com/watch?v=X8OMDM-zf_Y&list=PLXEMPXZ3PY1hbtWszqtxDoe4ZtTE4bw7x&index=1899,1,00:41,00:45,AVL,BRE,0,0,Ankle,2,-,1
+vid_087,https://www.youtube.com/watch?v=2nkrj1iWD2w&list=PLXEMPXZ3PY1hbtWszqtxDoe4ZtTE4bw7x&index=2419,1,01:04,01:07,CHE,TOT,0,0,Leg,0,-,1
+vid_088,https://www.youtube.com/watch?v=7I1gYJFr2PM,0,00:38,00:40,LEV,BAY,0,1,Body,2,Obvious goal opportunity,1
+vid_089,https://www.youtube.com/watch?v=7I1gYJFr2PM,0,00:41,00:43,LEV,BAY,0,1,Body,2,Obvious goal opportunity,1
+vid_090,https://www.youtube.com/watch?v=7I1gYJFr2PM,0,00:43,00:46,LEV,BAY,0,1,Body,2,Obvious goal opportunity,1
+vid_091,https://www.youtube.com/watch?v=7I1gYJFr2PM,3,03:53,03:55,Spain,Germany,0,0,Body,2,-,1
+vid_092,https://www.youtube.com/watch?v=7I1gYJFr2PM,1,05:56,05:58,TOT,WHU,0,0,Leg,2,-,1
+vid_093,https://www.youtube.com/watch?v=7I1gYJFr2PM,0,07:07,07:09,NFO,LUT,0,1,Body,2,-,1
+vid_094,https://www.youtube.com/watch?v=7I1gYJFr2PM,0,07:10,07:13,NFO,LUT,0,1,Body,2,-,1
+vid_095,https://www.youtube.com/watch?v=7I1gYJFr2PM,0,07:13,07:16,NFO,LUT,0,1,Body,2,-,1
+vid_096,https://www.youtube.com/watch?v=7I1gYJFr2PM,3,07:21,07:23,MAR,LAZ,0,1,Body,0,-,1
+vid_097,https://www.youtube.com/watch?v=7I1gYJFr2PM,3,07:24,07:26,MAR,LAZ,0,0,Body,0,-,1
+vid_098,https://www.youtube.com/watch?v=7I1gYJFr2PM,3,07:27,07:30,MAR,LAZ,0,0,Body,0,-,1
+vid_099,https://www.youtube.com/watch?v=7I1gYJFr2PM,0,07:37,07:39,RBL,DOR,0,1,Body,2,Obvious goal opportunity,1
+vid_100,https://www.youtube.com/watch?v=7I1gYJFr2PM,0,07:42,07:44,RBL,DOR,0,0,Body,2,Obvious goal opportunity,1
+vid_101,https://www.youtube.com/watch?v=7I1gYJFr2PM,0,08:04,08:05,NEW,BRE,0,1,Face,2,-,1
+vid_102,https://www.youtube.com/watch?v=7I1gYJFr2PM,0,08:10,08:12,NEW,BRE,0,0,Face,1,-,1
+vid_103,https://www.youtube.com/watch?v=7I1gYJFr2PM,0,08:20,08:22,SEV,DEP,0,1,Body,2,-,1
+vid_104,https://www.youtube.com/watch?v=7I1gYJFr2PM,0,08:23,08:25,SEV,DEP,0,1,Body,2,-,1

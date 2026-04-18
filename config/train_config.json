@@ -1,0 +1,29 @@
+{
+  "_comment": "MVFoul training config — tuned for MacBook M4 Pro 48 GB",
+
+  "train_annotation": "data/train/annotations.json",
+  "val_annotation":   "data/valid/annotations.json",
+  "video_root":       "data/",
+
+  "num_frames":  16,
+  "img_size":    224,
+  "max_views":   4,
+
+  "batch_size":   4,
+  "num_workers":  4,
+
+  "lr":           1e-4,
+  "weight_decay": 0.01,
+  "epochs":       30,
+
+  "checkpoint_dir": "models/checkpoints",
+
+  "_ram_guide": {
+    "total_ram_gb":        48,
+    "model_params_gb":     "~0.7 (Swin-T)",
+    "activations_per_batch_gb": "~3.5  (B=4, V=4, T=16, 224²)",
+    "worker_ram_gb":       "~8   (4 workers × 2 GB each)",
+    "os_headroom_gb":      "~6",
+    "available_for_cache_gb": "~30  — macOS unified memory fills this with file cache"
+  }
+}
